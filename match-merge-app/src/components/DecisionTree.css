@@ -1,0 +1,190 @@
+.decision-tree {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.decision-tree-header {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.decision-tree-header h2 {
+  margin: 0 0 10px 0;
+  color: #1a237e;
+}
+
+.decision-tree-description {
+  margin: 0;
+  color: #666;
+  font-size: 0.95em;
+}
+
+.decision-node {
+  margin: 15px 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.root-node {
+  border: 2px solid #e0e0e0;
+}
+
+.node-header {
+  background: #f5f5f5;
+  padding: 15px;
+  cursor: pointer;
+  border-left: 4px solid;
+  transition: all 0.3s ease;
+}
+
+.node-header:hover {
+  background: #eeeeee;
+}
+
+.node-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.node-title h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.2em;
+}
+
+.expand-icon {
+  color: #666;
+  font-size: 0.8em;
+  transition: transform 0.3s ease;
+}
+
+.decision-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  font-size: 0.85em;
+  margin: 5px 0;
+}
+
+.decision-badge.small {
+  padding: 4px 8px;
+  font-size: 0.75em;
+}
+
+.overall-score {
+  display: inline-block;
+  margin-left: 15px;
+  padding: 6px 12px;
+  background: #2196f3;
+  color: white;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 0.9em;
+}
+
+.node-reasoning {
+  padding: 15px;
+  background: #fafafa;
+  border-left: 4px solid #2196f3;
+  margin: 10px 15px;
+  color: #444;
+  font-style: italic;
+}
+
+.node-children {
+  padding: 15px;
+  background: #fafafa;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 15px;
+}
+
+.field-node {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+
+.field-node:hover {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+
+.field-node-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.field-name {
+  color: #1a237e;
+  font-size: 0.9em;
+}
+
+.field-similarity {
+  margin: 10px 0;
+}
+
+.similarity-bar-container {
+  width: 100%;
+  height: 20px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+
+.similarity-bar {
+  height: 100%;
+  transition: width 0.5s ease;
+  border-radius: 10px;
+}
+
+.similarity-value {
+  font-size: 0.85em;
+  color: #666;
+  font-weight: bold;
+}
+
+.field-reasoning {
+  margin: 10px 0;
+  padding: 8px;
+  background: #f9f9f9;
+  border-radius: 4px;
+  font-size: 0.85em;
+  color: #555;
+  line-height: 1.4;
+}
+
+.field-contribution {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #e0e0e0;
+  font-size: 0.8em;
+}
+
+.contribution-label {
+  color: #888;
+  font-weight: 500;
+}
+
+.contribution-value {
+  color: #333;
+  font-weight: bold;
+}

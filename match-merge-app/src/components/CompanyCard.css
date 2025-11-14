@@ -1,0 +1,105 @@
+.company-card {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 10px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.company-card.highlight {
+  border-color: #ff9800;
+  background: #fff8e1;
+}
+
+.company-card.selected {
+  border-color: #2196f3;
+  background: #e3f2fd;
+}
+
+.company-card:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transform: translateY(-2px);
+}
+
+.company-card-checkbox {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.company-card-checkbox input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.company-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.company-name {
+  margin: 0;
+  color: #1a237e;
+  font-size: 1.5em;
+  flex: 1;
+}
+
+.company-id {
+  background: #f5f5f5;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.85em;
+  color: #666;
+  font-family: monospace;
+}
+
+.company-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.company-field {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.field-label {
+  font-weight: bold;
+  color: #424242;
+  min-width: 100px;
+  font-size: 0.9em;
+}
+
+.field-value {
+  color: #616161;
+  flex: 1;
+}
+
+.company-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.company-merged-badge {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #4caf50;
+  color: white;
+  border-radius: 4px;
+  font-size: 0.85em;
+  font-weight: bold;
+}
